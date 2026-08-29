@@ -1,0 +1,13 @@
+# DA REST proxy config for Device Geo Editor.
+# Copy this file to da-proxy.properties and fill in your values.
+# da-proxy.properties is NOT shipped in the zip — it lives only on the server.
+#
+# da.base.url  — base URL of your DA WebServices endpoint (trailing slash required)
+# da.user      — NetOps Portal username (same account you log in with)
+# da.password  — password; the JSP rewrites this to {obfuscated}<base64> on first use
+# da.ssl.verify — false for dev environments with self-signed certs; true in production
+
+da.base.url=https://<your-da-host>/
+da.user=CHANGE_ME
+da.password=CHANGE_ME
+da.ssl.verify=false

@@ -1,0 +1,76 @@
+{
+  "value": [
+    {
+      "ID": 364518,
+      "Name": "cluster01-vrops1",
+      "PrimaryIPAddress": "10.10.1.101",
+      "Location": "San Jose, CA",
+      "Latitude": 45.601772,
+      "Longitude": -121.184845
+    },
+    {
+      "ID": 100001,
+      "Name": "atlanta-sw-core01",
+      "PrimaryIPAddress": "10.20.1.1",
+      "Location": "Atlanta, GA",
+      "Latitude": 33.749,
+      "Longitude": -84.388
+    },
+    {
+      "ID": 100002,
+      "Name": "atlanta-sw-dist01",
+      "PrimaryIPAddress": "10.20.1.2",
+      "Location": "Atlanta, GA",
+      "Latitude": 33.752,
+      "Longitude": -84.391
+    },
+    {
+      "ID": 100003,
+      "Name": "chicago-rtr-01",
+      "PrimaryIPAddress": "10.30.1.1",
+      "Location": "Chicago, IL",
+      "Latitude": 41.881,
+      "Longitude": -87.623
+    },
+    {
+      "ID": 100004,
+      "Name": "chicago-rtr-02",
+      "PrimaryIPAddress": "10.30.1.2",
+      "Location": "Chicago, IL",
+      "Latitude": 41.884,
+      "Longitude": -87.619
+    },
+    {
+      "ID": 100005,
+      "Name": "miami-fw-01",
+      "PrimaryIPAddress": "10.40.1.1",
+      "Location": "Miami, FL",
+      "Latitude": 25.774,
+      "Longitude": -80.19
+    },
+    {
+      "ID": 100006,
+      "Name": "nyc-core-01",
+      "PrimaryIPAddress": "10.50.1.1",
+      "Location": "New York, NY",
+      "Latitude": 40.713,
+      "Longitude": -74.006
+    },
+    {
+      "ID": 100007,
+      "Name": "nyc-access-01",
+      "PrimaryIPAddress": "10.50.1.10",
+      "Location": "New York, NY",
+      "Latitude": null,
+      "Longitude": null
+    },
+    {
+      "ID": 100008,
+      "Name": "seattle-rtr-01",
+      "PrimaryIPAddress": "10.60.1.1",
+      "Location": "Seattle, WA",
+      "Latitude": 47.607,
+      "Longitude": -122.332
+    }
+  ]
+}

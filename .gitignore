@@ -1,0 +1,15 @@
+# Build output
+dist/
+device-geo-editor/
+device-geo-editor.zip
+*.zip
+
+# Dependencies
+node_modules/
+
+# Backend credentials — never commit real .properties files
+public/da-proxy.properties
+
+# Editor / OS
+.DS_Store
+*.local

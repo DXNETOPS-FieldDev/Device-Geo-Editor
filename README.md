@@ -12,6 +12,8 @@ An App View that lets operators view and edit the geographic coordinates of mana
 - **One-click save** — writes Latitude, Longitude, and LocationDesc back to the DA REST API
 - **Debug mode** — append `?debug=1` to load sample data without hitting the portal at all
 
+![Device Geo Editor](docs/screenshot.png)
+
 ---
 
 ## Prerequisites

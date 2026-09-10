@@ -76,11 +76,13 @@ chmod 600 da-proxy.properties
 Edit `da-proxy.properties` and fill in your DA host, username, and password:
 
 ```properties
-da.base.url=https://<your-da-host>/
+da.base.url=https://<your-da-host>:<port>/
 da.user=<portal-username>
 da.password=<portal-password>
 da.ssl.verify=false   # set true if your DA has a valid trusted certificate
 ```
+
+`da.base.url` is the same address and port used to reach the DA web interface — for example, `https://da.example.com:8443/`. The port varies by customer configuration.
 
 Restart the console service so the JSP picks up the new file:
 
